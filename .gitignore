@@ -1,0 +1,10 @@
+static-server-*.log
+handwritten-*.jpg
+person_relation_rotated.jpg
+69f9b06d9702762cc3ed69539e089014.jpg
+a170101351e06e4455fe36c74114254d.jpg
+.agents/
+.superpowers/
+tests/
+*.md
+skills-lock.json

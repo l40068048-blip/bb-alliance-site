@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BB张浩梁联盟</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="dossier-hero" aria-label="BB张浩梁联盟视觉档案">
+        <div class="hero-copy">
+          <p class="kicker">视觉关系档案</p>
+          <h1>BB张浩梁联盟</h1>
+          <p class="hero-lead">围绕核心人物、部门分支与成员身份展开的组织关系展陈。</p>
+          <div id="heroStats" class="hero-stats" aria-label="档案概览"></div>
+        </div>
+        <div class="hero-route" aria-hidden="true">
+          <span>董帅</span>
+          <i></i>
+          <span>吴启威</span>
+          <i></i>
+          <span>邓米</span>
+        </div>
+      </section>
+
+      <section class="archive-section event-exhibit-section" aria-label="联盟事件簿">
+        <div class="section-heading">
+          <p class="kicker">联盟事件簿</p>
+          <h2>浩梁寻妻</h2>
+        </div>
+        <div id="allianceEvents" class="alliance-events"></div>
+      </section>
+
+      <section class="archive-section map-exhibit" aria-label="关系地图">
+        <div class="section-heading">
+          <p class="kicker">关系地图</p>
+          <h2>核心结构展开</h2>
+        </div>
+        <section class="workbench-toolbar" aria-label="筛选关系图">
+          <label class="search-field" for="peopleSearch">
+            <span>搜索人物</span>
+            <input id="peopleSearch" type="search" autocomplete="off" placeholder="输入姓名、部门或职务">
+          </label>
+          <label class="filter-field" for="departmentFilter">
+            <span>部门筛选</span>
+            <select id="departmentFilter">
+              <option value="all">全部部门</option>
+              <option value="上方来源关系">上方来源关系</option>
+              <option value="核心人物">核心人物</option>
+              <option value="特工部">特工部</option>
+              <option value="作曲部">作曲部</option>
+              <option value="谣言部">谣言部</option>
+              <option value="后勤部">后勤部</option>
+            </select>
+          </label>
+          <div id="workbenchStats" class="workbench-stats" aria-label="组织概览"></div>
+        </section>
+
+        <div class="workbench-grid">
+          <section class="chart-area" aria-label="BB 张浩梁联盟关系图" data-pan-canvas>
+            <div id="relationChart" class="relation-chart"></div>
+          </section>
+          <aside id="insightPanel" class="insight-panel" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <section class="archive-section department-exhibit-section" aria-label="部门展板">
+        <div class="section-heading">
+          <p class="kicker">部门展板</p>
+          <h2>分支与小组</h2>
+        </div>
+        <div id="departmentBoard" class="department-board"></div>
+      </section>
+
+      <section class="archive-section comparison-exhibit" aria-label="结构路线">
+        <div class="section-heading">
+          <p class="kicker">结构路线</p>
+          <h2>层级与分支</h2>
+        </div>
+        <div id="sourceComparison" class="source-comparison"></div>
+      </section>
+
+    </main>
+
+    <div id="profileDialog" class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profileTitle" hidden>
+      <div class="dialog-backdrop" data-close-profile></div>
+      <section class="profile-modal">
+        <button class="dialog-close" type="button" aria-label="关闭人物信息" data-close-profile>×</button>
+        <aside id="profilePanel" class="profile-panel" aria-live="polite"></aside>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
